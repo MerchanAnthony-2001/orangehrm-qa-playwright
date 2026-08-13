@@ -1,0 +1,24 @@
+
+LAURA BEATRIZ RIOS
+QA Automation Engineer
+Email: laura.rios.qa@example.com
+Teléfono: 0991234567
+
+
+PERFIL PROFESIONAL
+Ingeniera de Software especializada en Aseguramiento de la Calidad (QA) y Automatización de Pruebas. Experiencia en el diseño, desarrollo y ejecución de suites de pruebas E2E, integraciones continuas y pruebas de API.
+
+HABILIDADES TÉCNICAS
+- Herramientas: Playwright, Postman, Selenium, JUnit
+- Lenguajes: TypeScript, JavaScript, Java
+- Metodologías: Scrum, Agile, QA Automation, Data Flow Testing
+- Control de Versiones: Git, GitHub
+
+EXPERIENCIA LABORAL
+QA Automation Engineer  Tech Solutions
+- Automatización de flujos de trabajo E2E para aplicaciones web y móviles.
+- Implementación de patrones de diseño Page Object Model (POM).
+- Integración de scripts de prueba en pipelines de CI/CD.
+
+EDUCACIÓN
+Ingeniería en Software

@@ -1,0 +1,33 @@
+{
+  "adminUser": "Admin",
+  "adminPass": "admin123",
+  "newEmployee": {
+    "firstName": "Carlos",
+    "middleName": "Eduardo",
+    "lastName": "Mendoza",
+    "username": "carlos.mendoza.qa2026",
+    "password": "Password123!",
+    "imageRelativePath": "assets/avatar.jpg",
+    "otherId": "ID-998877"
+  },
+  "vacancy": {
+    "name": "QA Automation Engineer 2026",
+    "description": "Vacante automatizada creada para la prueba técnica E2E de QA.",
+    "hiringManagerHint": "a",
+    "numberOfPositions": "3"
+  },
+  "candidate": {
+    "firstName": "Laura",
+    "middleName": "Beatriz",
+    "lastName": "Rios",
+    "email": "laura.rios.qa@example.com",
+    "contactNumber": "0991234567",
+    "resumeRelativePath": "assets/resume.txt",
+    "keywords": "Playwright, TypeScript, QA, Automation",
+    "notes": "Candidato registrado mediante prueba automatizada E2E."
+  },
+  "buzz": {
+    "videoUrl": "https://www.youtube.com/watch?v=ypX57Rjq70E",
+    "commentText": "Excelente actualización del equipo."
+  }
+}
