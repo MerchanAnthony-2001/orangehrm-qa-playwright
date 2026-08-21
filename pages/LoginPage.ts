@@ -6,6 +6,7 @@ export class LoginPage {
   readonly passwordInput: Locator;
   readonly loginButton: Locator;
   readonly userDropdown: Locator;
+  readonly logoutMenuItem: Locator;
 
   constructor(page: Page) {
     this.page = page;
@@ -13,6 +14,7 @@ export class LoginPage {
     this.passwordInput = page.getByPlaceholder('Password');
     this.loginButton = page.getByRole('button', { name: 'Login' });
     this.userDropdown = page.locator('.oxd-userdropdown-tab');
+    this.logoutMenuItem = page.getByRole('menuitem', { name: 'Logout' });
   }
 
   async navigate(): Promise<void> {
@@ -27,5 +29,10 @@ export class LoginPage {
 
   async verifyLoginSuccess(): Promise<void> {
     await expect(this.userDropdown).toBeVisible();
+  }
+
+  async logout(): Promise<void> {
+    await this.userDropdown.click();
+    await this.logoutMenuItem.click();
   }
 }

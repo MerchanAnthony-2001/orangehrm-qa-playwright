@@ -67,8 +67,8 @@ export class PimPage {
 
     await this.saveBtn.click();
 
-    // Esperar a que la SPA de OrangeHRM redirija dinámicamente al perfil recién creado
-    await this.page.waitForURL(/viewPersonalDetails/, { timeout: 15000 }).catch(() => {});
+    // Manejo transparente de la redirección sin silenciar excepciones
+    await expect(this.page).toHaveURL(/viewPersonalDetails/, { timeout: 15000 });
   }
 
   async editEmployeeDetails(otherId: string): Promise<void> {
